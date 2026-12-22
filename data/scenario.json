@@ -1,0 +1,24 @@
+{
+  "start_scene": "hallway",
+  "scenes": {
+    "hallway": {
+      "text": "Вы стоите в темном коридоре перед тяжелой дверью.",
+      "is_final": false,
+      "choices": [
+        { "text": "Осмотреть пол", "next_scene": "find_key", "give_item": "rusty_key" },
+        { "text": "Открыть дверь", "next_scene": "freedom", "req_item": "rusty_key" }
+      ]
+    },
+    "find_key": {
+      "text": "Вы нашли ржавый ключ и вернулись к двери.",
+      "choices": [
+        { "text": "Назад к двери", "next_scene": "hallway" }
+      ]
+    },
+    "freedom": {
+      "text": "Дверь открыта! Вы выбрались.",
+      "is_final": true,
+      "choices": []
+    }
+  }
+}
